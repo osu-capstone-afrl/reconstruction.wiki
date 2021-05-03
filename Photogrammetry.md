@@ -2,9 +2,9 @@
 Agisoft Metashape, or Metashape, is a photogrammetry software that can reconstruct a 3D mesh of an object using images taken of it. For more information about Agisoft or Metashape, please visit https://www.agisoft.com/.
 
 ## Photogrammetry
-To begin the photogrammetry process, all the steps can be found on the toolbar in "Workflow." For more in depth information about Metashape, please visit the manual https://www.agisoft.com/pdf/metashape-pro_1_7_en.pdf.
+For more in depth information about Metashape, please visit the manual https://www.agisoft.com/pdf/metashape-pro_1_7_en.pdf.
 
-A quick tutorial of the reconstruction can be detailed as followed:
+To begin the photogrammetry process, all the steps can be found on the toolbar in "Workflow." A quick tutorial of the reconstruction can be detailed as followed:
 
 #### 1. Align photos
 Select all the photos that are needed using the navigation. Tie points or Key points will be found, depending on user design choice. A sparse point cloud and estimated camera locations will be produced from this step.
